@@ -25,7 +25,7 @@ const SavedVideos = () => (
                   <div className="saved-videos-icon-container">
                     <HiFire className="saved-videos-icon" />
                   </div>
-                  <h1 className="saved-videos-heading">Saved Videos</h1>
+                  <h1 className="saved-videos-heading">Saved Video</h1>
                 </div>
                 <ul className="saved-videos-list">
                   {savedList.map(eachItem => (
