@@ -1,0 +1,175 @@
+/* Clean, Simple Sidebar - YouTube Style */
+.sidebar-container {
+    width: 200px;
+    height: calc(100vh - 70px);
+    position: fixed;
+    top: 70px;
+    left: 0;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-right: 1px solid #e5e5e5;
+    overflow-y: auto;
+    z-index: 999;
+}
+
+.sidebar-container.dark {
+    background-color: #212121;
+    border-right: 1px solid #3d3d3d;
+}
+
+/* Menu Section */
+.menu-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+}
+
+/* Menu Items */
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 10px 24px;
+    text-decoration: none;
+    color: #030303;
+    font-size: 14px;
+    font-weight: 400;
+    transition: background-color 0.15s;
+    cursor: pointer;
+}
+
+.dark .sidebar-item {
+    color: #ffffff;
+}
+
+/* Hover Effects */
+.sidebar-item:hover {
+    background-color: #f2f2f2;
+}
+
+.dark .sidebar-item:hover {
+    background-color: #3d3d3d;
+}
+
+/* Active Item */
+.sidebar-item.active {
+    background-color: #f2f2f2;
+    font-weight: 500;
+}
+
+.dark .sidebar-item.active {
+    background-color: #3d3d3d;
+}
+
+/* Icons */
+.icon {
+    font-size: 20px;
+    min-width: 20px;
+}
+
+.sidebar-item p {
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Bottom Section */
+.bottom-section {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 24px;
+    color: #606060;
+    border-top: 1px solid #e5e5e5;
+}
+
+.dark .bottom-section {
+    color: #aaaaaa;
+    border-top: 1px solid #3d3d3d;
+}
+
+/* Contact Us Header */
+.pp {
+    font-weight: 600;
+    font-size: 13px;
+    color: #606060;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.dark .pp {
+    color: #aaaaaa;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.social-icons img:hover {
+    opacity: 0.7;
+}
+
+/* Bottom Text */
+.p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 18px;
+    color: #606060;
+    margin: 0;
+}
+
+.dark .p {
+    color: #aaaaaa;
+}
+
+/* Scrollbar */
+.sidebar-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.sidebar-container::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar-container::-webkit-scrollbar-thumb {
+    background: #909090;
+    border-radius: 4px;
+}
+
+.sidebar-container::-webkit-scrollbar-thumb:hover {
+    background: #606060;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar-container {
+        width: 72px;
+    }
+
+    .sidebar-item {
+        flex-direction: column;
+        gap: 4px;
+        padding: 16px 8px;
+        font-size: 10px;
+    }
+
+    .sidebar-item p {
+        font-size: 10px;
+    }
+
+    .bottom-section {
+        display: none;
+    }
+}

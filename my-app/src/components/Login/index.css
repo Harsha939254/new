@@ -1,0 +1,137 @@
+/* Simple Login Page */
+.div {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9f9f9;
+  font-family: 'Roboto', sans-serif;
+  padding: 20px;
+}
+
+/* Login Card */
+.div1 {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Logo */
+.img1 {
+  width: 150px;
+  margin-bottom: 30px;
+}
+
+/* Input Container */
+.div2,
+.div3 {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+/* Labels */
+label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #606060;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Input Fields */
+.password {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  background: #ffffff;
+  outline: none;
+  font-size: 14px;
+  color: #030303;
+  font-family: 'Roboto', sans-serif;
+  transition: border-color 0.2s;
+}
+
+.password::placeholder {
+  color: #909090;
+}
+
+.password:focus {
+  border-color: #065fd4;
+}
+
+/* Checkbox Container */
+.div4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.div4 input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.div4 span {
+  font-size: 14px;
+  color: #030303;
+  font-weight: 400;
+  user-select: none;
+  cursor: pointer;
+}
+
+/* Login Button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #065fd4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #0553c2;
+}
+
+.btn:active {
+  background-color: #044ba0;
+}
+
+/* Error Message */
+.div1 p {
+  margin-top: 12px;
+  color: #d93025;
+  background-color: #fce8e6;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 400;
+  border: 1px solid #f5c6cb;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .div1 {
+    padding: 30px 25px;
+  }
+
+  .img1 {
+    width: 120px;
+  }
+}

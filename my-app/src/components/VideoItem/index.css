@@ -1,0 +1,223 @@
+/* Main Container */
+.videoItemMainContainer {
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+.videoItemSubContainer {
+    display: flex;
+}
+
+.videoItemContent {
+    flex: 1;
+    background-color: #ffffff;
+}
+
+/* Video Content Wrapper */
+.video-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    margin-top: 70px;
+    margin-left: 240px;
+}
+
+/* Video Player */
+.video-player-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.react-player {
+    border-radius: 12px;
+}
+
+/* Video Title */
+.video-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #030303;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+/* Divider Section */
+.divider {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e5e5;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.views-and-date {
+    font-size: 14px;
+    color: #606060;
+    font-weight: 400;
+}
+
+.views-and-date p {
+    margin: 0;
+}
+
+/* Action Buttons Container */
+.divider1 {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    background-color: transparent;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #030303;
+    transition: all 0.2s ease;
+}
+
+.box:hover {
+    background-color: #f2f2f2;
+}
+
+.box svg {
+    font-size: 22px;
+}
+
+.box p {
+    margin: 0;
+}
+
+/* Separator Line */
+.separator {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 0;
+}
+
+/* Channel Section */
+.channel-section {
+    display: flex;
+    gap: 12px;
+    padding: 16px 0;
+    background-color: transparent;
+}
+
+.channel-logo {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.channel-section>div {
+    flex: 1;
+}
+
+.channel-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #030303;
+    margin: 0 0 2px 0;
+}
+
+.subscribers {
+    font-size: 12px;
+    color: #606060;
+    margin: 0 0 8px 0;
+}
+
+.description {
+    font-size: 14px;
+    color: #030303;
+    line-height: 1.6;
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Loader Container */
+.loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color: #ffffff;
+}
+
+/* Failure Container */
+.failure-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 24px;
+}
+
+.failure-container h1 {
+    font-size: 24px;
+    color: #030303;
+    margin-bottom: 12px;
+}
+
+.failure-container p {
+    font-size: 16px;
+    color: #606060;
+    margin-bottom: 24px;
+}
+
+.retry-button {
+    padding: 10px 24px;
+    background-color: #065fd4;
+    color: #ffffff;
+    border: none;
+    border-radius: 18px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.retry-button:hover {
+    background-color: #0553c2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .video-content {
+        margin-left: 0;
+        padding: 16px;
+    }
+
+    .divider {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .divider1 {
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .box {
+        flex: 1;
+        justify-content: center;
+    }
+}

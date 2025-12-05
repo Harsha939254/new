@@ -1,0 +1,103 @@
+/* Clean, Simple Header - YouTube Style */
+.header-container {
+  width: 100%;
+  height: 70px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Logo Section */
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 32px;
+}
+
+/* Right Section */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Theme Button */
+.theme-btn {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.theme-btn:hover {
+  background-color: #f2f2f2;
+}
+
+.color {
+  color: #030303;
+}
+
+/* Profile Image */
+.profile {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Logout Button */
+.logout-btn {
+  padding: 9px 16px;
+  background-color: transparent;
+  color: #065fd4;
+  border: 1px solid #065fd4;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #def1ff;
+}
+
+/* Dark Mode */
+.header-container.dark {
+  background-color: #212121;
+  border-bottom: 1px solid #3d3d3d;
+}
+
+.dark .theme-btn:hover {
+  background-color: #3d3d3d;
+}
+
+.dark .color {
+  color: #ffffff;
+}
+
+.dark .logout-btn {
+  color: #3ea6ff;
+  border-color: #3ea6ff;
+}
+
+.dark .logout-btn:hover {
+  background-color: #263850;
+}

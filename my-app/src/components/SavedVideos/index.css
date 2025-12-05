@@ -1,0 +1,161 @@
+.saved-videos-route {
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+.saved-videos-content {
+    margin-top: 70px;
+    margin-left: 200px;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: column;
+    background-color: #f9f9f9;
+}
+
+.saved-videos-banner {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ebebeb;
+    width: 100%;
+}
+
+.saved-videos-icon-container {
+    background-color: #e2e8f0;
+    border-radius: 50%;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.saved-videos-icon {
+    color: #ff0000;
+    font-size: 30px;
+}
+
+.saved-videos-heading {
+    font-family: 'Roboto';
+    font-size: 32px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 0;
+}
+
+.saved-videos-list {
+    list-style-type: none;
+    padding: 40px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.saved-video-item {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.saved-video-thumbnail {
+    width: 300px;
+    height: 170px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.saved-video-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.saved-video-title {
+    font-family: 'Roboto';
+    font-size: 20px;
+    font-weight: 500;
+    color: #1e293b;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.saved-video-channel {
+    font-family: 'Roboto';
+    font-size: 14px;
+    color: #475569;
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+.saved-video-stats {
+    font-family: 'Roboto';
+    font-size: 14px;
+    color: #475569;
+    margin: 0;
+}
+
+.no-saved-videos-view {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    /* Ensure it takes full height of the content area if empty */
+    flex-grow: 1;
+}
+
+.no-saved-videos-image {
+    width: 50%;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.no-saved-videos-heading {
+    font-family: 'Roboto';
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.no-saved-videos-description {
+    font-family: 'Roboto';
+    font-size: 16px;
+    color: #475569;
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+    .saved-videos-content {
+        margin-left: 72px;
+    }
+
+    .saved-videos-banner {
+        padding: 15px 20px;
+    }
+
+    .saved-videos-heading {
+        font-size: 24px;
+    }
+
+    .saved-video-item {
+        flex-direction: column;
+    }
+
+    .saved-video-thumbnail {
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .saved-videos-content {
+        margin-left: 0;
+    }
+}

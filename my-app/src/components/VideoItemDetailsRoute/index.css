@@ -1,0 +1,268 @@
+/* Container */
+.videoPageWrapper {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.videoPageContainer {
+    width: 100%;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+/* Search Bar */
+.searchContainer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.searchInput {
+    flex-grow: 1;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 2px 0 0 2px;
+    outline: none;
+    color: #030303;
+    font-family: 'Roboto', sans-serif;
+}
+
+.searchInput:focus {
+    border-color: #1c62b9;
+}
+
+.searchBtn {
+    padding: 10px 20px;
+    background-color: #f8f8f8;
+    border: 1px solid #ccc;
+    border-radius: 0 2px 2px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchBtn:hover {
+    background-color: #f0f0f0;
+}
+
+.searchIcon {
+    font-size: 20px;
+    color: #606060;
+}
+
+/* Premium Banner */
+.bannerWrapper {
+    margin-bottom: 24px;
+}
+
+.premiumBanner {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/nxt-watch-banner-bg.png');
+    background-size: cover;
+    padding: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: relative;
+}
+
+.topRow {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.premiumLogo {
+    width: 140px;
+}
+
+.closeIcon {
+    cursor: pointer;
+    font-size: 24px;
+    color: #000;
+}
+
+.premiumText {
+    font-size: 20px;
+    color: #1e293b;
+    margin: 20px 0;
+    font-weight: 500;
+    max-width: 400px;
+    line-height: 1.5;
+}
+
+.premiumButton {
+    background-color: transparent;
+    color: #1e293b;
+    border: 1px solid #1e293b;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Videos Grid */
+.videosList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Video Card */
+.videoCard {
+    width: 100%;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.videoLink {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.videoThumbnail {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.videoDetails {
+    display: flex;
+    align-items: flex-start;
+    padding-right: 24px;
+}
+
+.channelLogo {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    margin-right: 12px;
+    margin-top: 4px;
+}
+
+.videoMeta {
+    display: flex;
+    flex-direction: column;
+}
+
+.videoTitle {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #030303;
+    margin: 0 0 6px 0;
+    line-height: 1.4;
+    display: -webkit-box;
+    /* -webkit-line-clamp: 2; */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.channelName {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    color: #606060;
+    margin: 0 0 4px 0;
+}
+
+.statsRow {
+    display: flex;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    color: #606060;
+}
+
+.videoViews {
+    margin: 0;
+}
+
+.publishedAt {
+    margin: 0 0 0 4px;
+}
+
+/* No Results / Failure */
+.no-results-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    text-align: center;
+}
+
+.no-results-image {
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.no-results-heading {
+    font-size: 24px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.no-results-description {
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+.retry-btn {
+    background-color: #4f46e5;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Loader */
+.loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+
+/* Responsive */
+@media screen and (max-width: 576px) {
+    .searchContainer {
+        max-width: 100%;
+    }
+
+    .videosList {
+        grid-template-columns: 1fr;
+    }
+
+    .videoThumbnail {
+        border-radius: 0;
+    }
+
+    .premiumBanner {
+        padding: 20px;
+    }
+
+    .premiumLogo {
+        width: 100px;
+    }
+
+    .premiumText {
+        font-size: 16px;
+    }
+}
