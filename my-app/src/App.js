@@ -7,6 +7,8 @@ import NotFound from './components/NotFound'
 import DarkTheme from './context/DarkTheme'
 import VideoItem from './components/VideoItem'
 import SavedVideos from './components/SavedVideos'
+import TrendingRoute from './components/TrendingRoute'
+import GamingRoute from './components/GamingRoute'
 class App extends Component {
   state={savedList:[]}
 
@@ -25,6 +27,8 @@ class App extends Component {
           <Route path="/login" element={<Login />} />
           <Route path="/" element={jwtToken!==undefined?<Home/>:<Navigate to="/login"/>}/>
           <Route path="/saved" element={jwtToken!==undefined?<SavedVideos/>:<Navigate to="/login"/>}/>
+          <Route path="/trending" element={jwtToken!==undefined?<TrendingRoute/>:<Navigate to="/login"/>}/>
+          <Route path="/gaming" element={jwtToken!==undefined?<GamingRoute/>:<Navigate to="/login"/>}/>
           <Route path="/videos/:id" element={<VideoItem/>}/>
           <Route path='*' element={<NotFound/>}/>
         </Routes>

@@ -21,23 +21,25 @@
 }
 
 .saved-videos-icon-container {
-    background-color: #e2e8f0;
+    background-color: #e0e9f0;
     border-radius: 50%;
-    padding: 15px;
+    padding: 12px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-right: 20px;
+    margin-right: 16px;
+    height: 60px;
+    width: 60px;
 }
 
 .saved-videos-icon {
     color: #ff0000;
-    font-size: 30px;
+    font-size: 28px;
 }
 
 .saved-videos-heading {
     font-family: 'Roboto';
-    font-size: 32px;
+    font-size: 24px;
     font-weight: bold;
     color: #1e293b;
     margin: 0;

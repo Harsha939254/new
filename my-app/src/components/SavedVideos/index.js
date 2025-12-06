@@ -1,8 +1,3 @@
-
-
-
-
-
 import { HiFire } from 'react-icons/hi'
 import DarkTheme from '../../context/DarkTheme'
 import Header from '../Header'
