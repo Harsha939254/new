@@ -61,7 +61,6 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    /* Centered grid */
     padding: 24px 40px;
     list-style-type: none;
     margin: 0;
